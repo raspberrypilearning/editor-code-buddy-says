@@ -13,7 +13,8 @@ when I receive [buddy turn v]
 wait (0.1) seconds
 start sound (watch me v)
 say [Watch me] for (1) seconds
-add (item (pick random (1) to (length of [all_moves v])) of [all_moves v]) to [buddy_moves v]
+set [move v] to (pick random (1) to (length of [all_moves v]))
+add (item (move) of [all_moves v]) to [buddy_moves v]
 set [move v] to (1)
 repeat (length of [buddy_moves v])
 perform_move (item (move) of [buddy_moves v]) :: custom
