@@ -1,0 +1,4 @@
+name: "Code Buddy says starter"
+identifier: "editor-code-buddy-says-starter"
+type: 'code_editor_scratch'
+build: true
