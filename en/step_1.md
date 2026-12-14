@@ -1,45 +1,41 @@
-## What you will make
-OR
-## What you will do - change meta if you use this
+## Start the game
 
-A brief description - one or two sentences. 
+Get **Code Buddy** ready to perform the first move.
 
---- print-only ---
+## Step 1
 
-![ALT TEXT](images/IMAGE.png)
+Add `when green flag clicked`{:class="block3events"} and `broadcast ()`{:class="block3events"}. Open the drop-down in `broadcast ()`{:class="block3events"}, choose **New message** and name it `start`{:class="block3events"}.
 
---- /print-only ---
+![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
---- no-print ---
+```blocks3
+when green flag clicked
+broadcast (start v)
+```
 
-[Editor embed](https://editor.raspberrypi.org/en/embed/viewer/project-slug)
+## Step 2
 
---- /no-print ---
+Add `when I receive ()`{:class="block3events"} for `start`{:class="block3events"}, then `switch costume to ()`{:class="block3looks"} and `broadcast ()`{:class="block3events"}. Make a new message called `buddy turn`{:class="block3events"}.
 
---- no-print ---
+```blocks3
+when I receive [start v]
+switch costume to (normal v)
+broadcast (buddy turn v)
+```
 
-Video embed
+## Step 3
 
-<video width="640" height="360" controls>
-<source src="images/videoname.mp4" type="video/mp4">
-</video>
+Add `when I receive ()`{:class="block3events"} for `buddy turn`{:class="block3events"}, then `wait () seconds`{:class="block3control"}, `start sound ()`{:class="block3sound"} and `say () for () seconds`{:class="block3looks"}.
 
-Youtube embed 
-<html>
-<div style="position: relative; overflow: hidden; padding-top: 56.25%;">
-<iframe style="position: absolute; top: 0; left: 0; right: 0; width: 100%; height: 100%; border: none;" src="https://www.youtube.com/embed/XXXXXXXXX?rel=0&cc_load_policy=1" allowfullscreen allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share">
-</iframe>
-</div><br>
-</html>
+```blocks3
+when I receive [buddy turn v]
+wait (0.1) seconds
+start sound (watch me v)
+say [Watch me] for (1) seconds
+```
 
-Scratch embed
-<div class="scratch-preview">
- <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/XXXXXXXXX/?autostart=false" frameborder="0"></iframe>
-</div>
+## Now run your code
 
---- /no-print ---
+Click the green flag. **Code Buddy** plays the `watch me`{:class="block3sound"} sound and says "Watch me".
 
-### You will need:
-- a
-- b
-- c
+![Code Buddy says "Watch me" above the move buttons.](images/step_1.png){:width="450px"}

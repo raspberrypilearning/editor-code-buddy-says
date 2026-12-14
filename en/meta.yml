@@ -1,15 +1,10 @@
-title: Project title in sentence case
+title: Code Buddy says
 hero_image: images/banner.png
-description: A short description of the project
+description: Make a memory game where you copy Code Buddy's moves.
 listed: false
-landing: false
+landing: true
 pdf: false
 steps:
-  - title: What you will make
-  - title: Step title
+  - title: Start the game
     completion:
-      - engaged      
-  - title: Challenge
-    challenge: true
-    completion:
-      - external
+      - engaged
