@@ -12,3 +12,4 @@ steps:
   - title: Add the other moves
   - title: Pick a random move
   - title: Build the sequence
+  - title: Hand over to the player
