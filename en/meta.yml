@@ -18,3 +18,4 @@ steps:
   - title: Copy the button script
   - title: Check the moves
   - title: Game over
+  - title: Keep score
