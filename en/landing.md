@@ -7,7 +7,7 @@ Click the green flag. Watch **Code Buddy**, then click the buttons in the same o
 > [!NOPRINT]
 >
 > <div class="scratch-preview">
->  <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/XXXXXXXXX/?autostart=false" frameborder="0"></iframe>
+>  <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/1450322588/?autostart=false" frameborder="0"></iframe>
 > </div>
 
 > [!PRINTONLY]
