@@ -13,3 +13,4 @@ steps:
   - title: Pick a random move
   - title: Build the sequence
   - title: Hand over to the player
+  - title: Make the wave button pop
