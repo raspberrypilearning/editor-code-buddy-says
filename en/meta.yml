@@ -10,3 +10,4 @@ steps:
       - engaged
   - title: Make Code Buddy wave
   - title: Add the other moves
+  - title: Pick a random move
