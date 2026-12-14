@@ -18,7 +18,7 @@ Inside the `if`{:class="block3control"}, add `switch costume to ()`{:class="bloc
 
 ```blocks3
 define perform_move (move)
-if <(move) = [wave]> then
+if <(move :: custom-arg) = [wave]> then
 switch costume to (wave v)
 wait (0.5) seconds
 switch costume to (normal v)
