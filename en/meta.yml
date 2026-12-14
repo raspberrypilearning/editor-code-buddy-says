@@ -23,3 +23,7 @@ steps:
   - title: Change the pitch
     completion:
       - internal
+  - title: Make it your own
+    challenge: true
+    completion:
+      - external
