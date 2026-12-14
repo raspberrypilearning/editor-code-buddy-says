@@ -20,3 +20,6 @@ steps:
   - title: Game over
   - title: Keep score
   - title: Record your own voice
+  - title: Change the pitch
+    completion:
+      - internal
