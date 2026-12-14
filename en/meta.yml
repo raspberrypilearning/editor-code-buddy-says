@@ -8,3 +8,4 @@ steps:
   - title: Start the game
     completion:
       - engaged
+  - title: Make Code Buddy wave
