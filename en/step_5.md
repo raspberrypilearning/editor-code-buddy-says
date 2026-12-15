@@ -2,6 +2,8 @@
 
 ## Step 1
 
+Make a list called `buddy_moves`{:class="block3variables"}. Choose **For all sprites**.
+
 Save the chosen move in `buddy_moves`{:class="block3variables"}. You can right-click `item () of [all_moves]`{:class="block3variables"} and choose **Duplicate**.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}

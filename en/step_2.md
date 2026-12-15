@@ -51,3 +51,7 @@ say [Watch me] for (1) seconds
 Click the green flag. **Code Buddy** says "Watch me", then waves.
 
 ![Code Buddy says "Watch me", waves, then goes back to normal.](images/step_2.gif){:width="450px"}
+
+> [!DEBUG]
+>
+> If **Code Buddy** says “Watch me” but doesn’t wave, check that you typed `wave`{:class="block3myblocks"} in both `perform_move`{:class="block3myblocks"} and the `() = ()`{:class="block3operators"} block. Look for extra spaces.

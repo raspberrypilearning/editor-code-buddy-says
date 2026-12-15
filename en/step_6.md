@@ -23,6 +23,8 @@ end
 
 ## Step 2
 
+Make a list called `player_moves`{:class="block3variables"}. Choose **For all sprites**.
+
 When the player’s turn starts, clear `player_moves`{:class="block3variables"} and make **Code Buddy** say “You try”.
 
 ```blocks3

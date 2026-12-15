@@ -2,6 +2,8 @@
 
 ## Step 1
 
+Make a variable called `accepting moves`{:class="block3variables"}. Choose **For all sprites**.
+
 Set `accepting moves`{:class="block3variables"} to `0`{:class="block3variables"} at the start of the game.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
