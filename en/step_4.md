@@ -2,6 +2,10 @@
 
 ## Step 1
 
+In `Variables`{:class="block3variables"}, choose **Make a List**. Name it `all_moves`{:class="block3variables"} and choose **For all sprites**.
+
+Untick the box next to each list or variable you create to hide it on the Stage.
+
 Clear `all_moves`{:class="block3variables"} at the start of the game, then add the four move names.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
@@ -19,7 +23,9 @@ broadcast (buddy turn v)
 
 ## Step 2
 
-Set the orange `move`{:class="block3variables"} variable to a random position in `all_moves`{:class="block3variables"}. Use the length of the list as the biggest number.
+In `Variables`{:class="block3variables"}, choose **Make a Variable**. Name it `move`{:class="block3variables"} and choose **For all sprites**.
+
+Use the orange `move`{:class="block3variables"} variable to store a random position in `all_moves`{:class="block3variables"}. The pink `move`{:class="block3myblocks"} input takes a move name.
 
 ```blocks3
 when I receive [buddy turn v]

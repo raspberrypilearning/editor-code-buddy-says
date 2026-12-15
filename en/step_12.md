@@ -2,6 +2,8 @@
 
 ## Step 1
 
+Make a variable called `score`{:class="block3variables"}. Choose **For all sprites**.
+
 Set `score`{:class="block3variables"} to `0`{:class="block3variables"} at the start of each game.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
