@@ -1,10 +1,8 @@
 ## Hand over to the player
 
-Tell the player when it's their turn to copy the moves.
-
 ## Step 1
 
-Add `broadcast ()`{:class="block3events"} to the end of the `when I receive [buddy turn]`{:class="block3events"} script, after the `repeat`{:class="block3control"}. Make a new message called `player turn`{:class="block3events"}.
+After the `repeat`{:class="block3control"} loop, `broadcast`{:class="block3events"} a new message called `player turn`{:class="block3events"}.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
@@ -25,7 +23,7 @@ end
 
 ## Step 2
 
-Add `when I receive ()`{:class="block3events"} for `player turn`{:class="block3events"}, then `delete all of [player_moves]`{:class="block3variables"}, `start sound ()`{:class="block3sound"} and `say () for () seconds`{:class="block3looks"}.
+When the player’s turn starts, clear `player_moves`{:class="block3variables"} and make **Code Buddy** say “You try”.
 
 ```blocks3
 when I receive [player turn v]

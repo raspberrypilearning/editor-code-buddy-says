@@ -1,8 +1,6 @@
 ## Change the pitch
 
-Make **Code Buddy**'s voice higher or deeper.
-
-Add `set [pitch] effect to ()`{:class="block3sound"} above `broadcast (start)`{:class="block3events"} and type `60`{:class="block3sound"}.
+Set the `pitch`{:class="block3sound"} effect to `60`{:class="block3sound"} to make **Code Buddy**’s voice higher.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 

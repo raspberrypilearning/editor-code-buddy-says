@@ -1,34 +1,42 @@
 ## Make Code Buddy wave
 
-Make a block that **Code Buddy** can use to perform any move, starting with a wave.
-
 ## Step 1
 
-Go to `My Blocks`{:class="block3myblocks"} and click **Make a Block**. Name the block `perform_move`{:class="block3myblocks"}, click **Add an input number or text** and name the input `move`{:class="block3myblocks"}. Click **OK**.
+In `My Blocks`{:class="block3myblocks"}, choose **Make a Block**. Name it `perform_move`{:class="block3myblocks"}.
+
+Choose **Add an input number or text**. Name the input `move`{:class="block3myblocks"} and click **OK**.
 
 ![The Make a Block window with a block called perform_move and an input called move.](images/make-a-block.png){:width="400px"}
 
 ## Step 2
 
-Add `if <> then`{:class="block3control"} under `define perform_move (move)`{:class="block3myblocks"}. Put `() = ()`{:class="block3operators"} in the condition, drag `move`{:class="block3myblocks"} from the `define`{:class="block3myblocks"} block into its left side and type `wave`{:class="block3operators"} in its right side.
-
-Inside the `if`{:class="block3control"}, add `switch costume to ()`{:class="block3looks"}, `wait () seconds`{:class="block3control"}, `switch costume to ()`{:class="block3looks"} and `wait () seconds`{:class="block3control"}.
+Use `if <> then`{:class="block3control"} to check whether the move is `wave`{:class="block3operators"}. Drag `move`{:class="block3myblocks"} from the `define`{:class="block3myblocks"} block into `() = ()`{:class="block3operators"}.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
 ```blocks3
 define perform_move (move :: custom)
 if <(move :: custom) = [wave]> then
-switch costume to (wave v)
-wait (0.5) seconds
-switch costume to (normal v)
-wait (0.5) seconds
 end
 ```
 
 ## Step 3
 
-Add `perform_move ()`{:class="block3myblocks"} to the end of the `when I receive [buddy turn]`{:class="block3events"} script and type `wave`{:class="block3myblocks"} in it.
+Inside the `if`{:class="block3control"}, switch to the `wave`{:class="block3looks"} costume and back to `normal`{:class="block3looks"}. Pause after each change.
+
+```blocks3
+define perform_move (move :: custom)
+if <(move :: custom) = [wave]> then
++switch costume to (wave v)
++wait (0.5) seconds
++switch costume to (normal v)
++wait (0.5) seconds
+end
+```
+
+## Step 4
+
+After “Watch me”, use `perform_move`{:class="block3myblocks"} to ask **Code Buddy** to wave.
 
 ```blocks3
 when I receive [buddy turn v]

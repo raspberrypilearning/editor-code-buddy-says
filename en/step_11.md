@@ -1,10 +1,8 @@
 ## Game over
 
-Start a new game when the player makes a mistake.
-
 ## Step 1
 
-Inside the `else`{:class="block3control"}, add `start sound ()`{:class="block3sound"}, `say () for () seconds`{:class="block3looks"} and `broadcast ()`{:class="block3events"}.
+In the `else`{:class="block3control"} section, make **Code Buddy** tell the player to try again and `broadcast`{:class="block3events"} `start`{:class="block3events"}.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
@@ -29,7 +27,7 @@ end
 
 ## Step 2
 
-Add two `delete all of []`{:class="block3variables"} blocks under `switch costume to ()`{:class="block3looks"}, for `player_moves`{:class="block3variables"} and `buddy_moves`{:class="block3variables"}.
+Clear `player_moves`{:class="block3variables"} and `buddy_moves`{:class="block3variables"} when a new game starts.
 
 ```blocks3
 when I receive [start v]
@@ -47,6 +45,6 @@ broadcast (buddy turn v)
 
 ## Now run your code
 
-Click the green flag. When **Code Buddy** says "You try", click the wrong button. **Code Buddy** plays the `uh oh`{:class="block3sound"} sound and says "You went wrong. Try again", then starts a new game with one move.
+Click the green flag. After “You try”, copy the sequence but get the last move wrong. **Code Buddy** should start a new game with just one move.
 
 ![The player clicks blink instead of wave. Code Buddy says "You went wrong. Try again", then starts again with one move.](images/step_11.gif){:width="450px"}

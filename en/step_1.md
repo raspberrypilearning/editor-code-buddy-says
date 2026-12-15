@@ -1,10 +1,8 @@
 ## Start the game
 
-Get **Code Buddy** ready to perform the first move.
-
 ## Step 1
 
-Add `when green flag clicked`{:class="block3events"} and `broadcast ()`{:class="block3events"}. Open the drop-down in `broadcast ()`{:class="block3events"}, choose **New message** and name it `start`{:class="block3events"}.
+When the green flag is clicked, `broadcast`{:class="block3events"} a **New message** called `start`{:class="block3events"}.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
@@ -15,7 +13,7 @@ broadcast (start v)
 
 ## Step 2
 
-Add `when I receive ()`{:class="block3events"} for `start`{:class="block3events"}, then `switch costume to ()`{:class="block3looks"} and `broadcast ()`{:class="block3events"}. Make a new message called `buddy turn`{:class="block3events"}.
+On `start`{:class="block3events"}, switch to the `normal`{:class="block3looks"} costume and send a new message called `buddy turn`{:class="block3events"}.
 
 ```blocks3
 when I receive [start v]
@@ -25,7 +23,7 @@ broadcast (buddy turn v)
 
 ## Step 3
 
-Add `when I receive ()`{:class="block3events"} for `buddy turn`{:class="block3events"}, then `wait () seconds`{:class="block3control"}, `start sound ()`{:class="block3sound"} and `say () for () seconds`{:class="block3looks"}.
+When **Code Buddy** receives `buddy turn`{:class="block3events"}, make it say “Watch me” out loud and in a speech bubble.
 
 ```blocks3
 when I receive [buddy turn v]

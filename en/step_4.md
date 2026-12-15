@@ -1,10 +1,8 @@
 ## Pick a random move
 
-Make **Code Buddy** choose a different move each time.
-
 ## Step 1
 
-Add `delete all of [all_moves]`{:class="block3variables"} and four `add [] to [all_moves]`{:class="block3variables"} blocks to the `when I receive [start]`{:class="block3events"} script. Type `wave`{:class="block3variables"}, `jump`{:class="block3variables"}, `blink`{:class="block3variables"} and `dance`{:class="block3variables"} in the `add`{:class="block3variables"} blocks.
+Clear `all_moves`{:class="block3variables"} at the start of the game, then add the four move names.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
@@ -21,14 +19,28 @@ broadcast (buddy turn v)
 
 ## Step 2
 
-Drag `item () of [all_moves]`{:class="block3variables"} into `perform_move ()`{:class="block3myblocks"}. Put `pick random () to ()`{:class="block3operators"} in its first input, then `length of [all_moves]`{:class="block3variables"} in the second input of `pick random`{:class="block3operators"}.
+Set the orange `move`{:class="block3variables"} variable to a random position in `all_moves`{:class="block3variables"}. Use the length of the list as the biggest number.
 
 ```blocks3
 when I receive [buddy turn v]
 wait (0.1) seconds
 start sound (watch me v)
 say [Watch me] for (1) seconds
-+perform_move (item (pick random (1) to (length of [all_moves v])) of [all_moves v]) :: custom
++set [move v] to (pick random (1) to (length of [all_moves v]))
+perform_move [jump] :: custom
+```
+
+## Step 3
+
+Use `item () of [all_moves]`{:class="block3variables"} to give `perform_move`{:class="block3myblocks"} the move at that position.
+
+```blocks3
+when I receive [buddy turn v]
+wait (0.1) seconds
+start sound (watch me v)
+say [Watch me] for (1) seconds
+set [move v] to (pick random (1) to (length of [all_moves v]))
++perform_move (item (move) of [all_moves v]) :: custom
 ```
 
 ## Now run your code

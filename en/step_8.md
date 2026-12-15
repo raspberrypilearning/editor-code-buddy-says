@@ -1,10 +1,8 @@
 ## Wait for your turn
 
-Make the **wave** button work only during the player's turn, and only until the player has made as many moves as **Code Buddy**.
-
 ## Step 1
 
-Add `set [accepting moves] to ()`{:class="block3variables"} under `when I receive [start]`{:class="block3events"} and type `0`{:class="block3variables"}. Add another `set [accepting moves] to ()`{:class="block3variables"} under `delete all of [player_moves]`{:class="block3variables"} and type `1`{:class="block3variables"}.
+Set `accepting moves`{:class="block3variables"} to `0`{:class="block3variables"} at the start of the game.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
@@ -20,6 +18,8 @@ add [dance] to [all_moves v]
 broadcast (buddy turn v)
 ```
 
+Set it to `1`{:class="block3variables"} when the player’s turn begins.
+
 ```blocks3
 when I receive [player turn v]
 delete all of [player_moves v]
@@ -30,9 +30,7 @@ say [You try] for (1) seconds
 
 ## Step 2
 
-Add `if <> then`{:class="block3control"} around the blocks under `set size to () %`{:class="block3looks"}, then another `if <> then`{:class="block3control"} inside it, around the same blocks.
-
-In the first `if`{:class="block3control"}, put `() = ()`{:class="block3operators"} with `accepting moves`{:class="block3variables"} and `1`{:class="block3operators"}. In the second, put `() < ()`{:class="block3operators"} with `length of [player_moves]`{:class="block3variables"} and `length of [buddy_moves]`{:class="block3variables"}.
+Use `if <> then`{:class="block3control"} so the **wave** button only records a move and pops when `accepting moves`{:class="block3variables"} is `1`{:class="block3operators"}.
 
 ![wave](images/wave-sprite.png){:width="100px"}
 
@@ -40,7 +38,22 @@ In the first `if`{:class="block3control"}, put `() = ()`{:class="block3operators
 when this sprite clicked
 set size to (100) %
 +if <(accepting moves) = (1)> then
-if <(length of [player_moves v]) < (length of [buddy_moves v])> then
+add [wave] to [player_moves v]
+change size by (10)
+play sound (Pop v) until done
+change size by (-10)
+end
+```
+
+## Step 3
+
+Inside the first `if`{:class="block3control"}, add a second `if`{:class="block3control"}. Only accept another move if `player_moves`{:class="block3variables"} is shorter than `buddy_moves`{:class="block3variables"}.
+
+```blocks3
+when this sprite clicked
+set size to (100) %
+if <(accepting moves) = (1)> then
++if <(length of [player_moves v]) < (length of [buddy_moves v])> then
 add [wave] to [player_moves v]
 change size by (10)
 play sound (Pop v) until done
@@ -51,6 +64,8 @@ end
 
 ## Now run your code
 
-Click the green flag and click the **wave** button while **Code Buddy** is moving. Nothing happens. After **Code Buddy** says "You try", the button pops again.
+Click the green flag. Try **wave** while **Code Buddy** moves. It should stay still.
+
+After “You try”, click **wave** several times. It should pop once for each move in the sequence, then stop.
 
 ![Clicking the wave button does nothing while Code Buddy moves, then it pops after "You try".](images/step_8.gif){:width="450px"}

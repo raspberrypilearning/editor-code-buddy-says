@@ -1,7 +1,5 @@
 ## Copy the button script
 
-Give the **jump**, **blink** and **dance** buttons the same script as **wave**.
-
 ## Step 1
 
 ![wave](images/wave-sprite.png){:width="100px"}

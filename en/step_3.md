@@ -1,12 +1,10 @@
 ## Add the other moves
 
-Teach **Code Buddy** to dance, jump and blink.
-
 ## Step 1
 
-Right-click the `if <> then`{:class="block3control"} block, choose **Duplicate** and attach the copy under it. In the copy, change `wave`{:class="block3operators"} to `dance`{:class="block3operators"} and choose `dance`{:class="block3looks"} in the first `switch costume to ()`{:class="block3looks"}.
+Right-click the `if`{:class="block3control"} block and choose **Duplicate**. Attach the copy underneath. Change both the move name and the costume to `dance`{:class="block3looks"}.
 
-Duplicate the last `if`{:class="block3control"} block twice more and change the copies in the same way for `jump`{:class="block3operators"} and `blink`{:class="block3operators"}.
+Repeat for `jump`{:class="block3looks"} and `blink`{:class="block3looks"}.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 

@@ -1,6 +1,6 @@
 ## Record your own voice
 
-If you have a microphone, record Code Buddy's lines in your own voice. If you can't record, go on to the next step.
+You can skip this page if you don’t have a microphone.
 
 ## Step 1
 
@@ -10,7 +10,9 @@ Click the **Sounds** tab. Hover over **Choose a Sound** and click **Record**.
 
 ![The Record option in the Choose a Sound menu.](images/record-sound.png){:width="300px"}
 
-Click **Record**, say "Watch me", then click **Stop recording**. Drag the handles to trim any silence, then click **Save**. Name the new sound `my watch me`{:class="block3sound"}.
+Click **Record**, say “Watch me”, then click **Stop recording**.
+
+Trim any silence with the handles. Click **Save** and name the sound `my watch me`{:class="block3sound"}.
 
 Record "You try", "Well done" and "Uh oh" in the same way.
 

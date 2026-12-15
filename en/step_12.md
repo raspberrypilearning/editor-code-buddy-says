@@ -1,10 +1,8 @@
 ## Keep score
 
-Count each turn the player gets right, and tell them their score when the game ends.
-
 ## Step 1
 
-Add `set [score] to ()`{:class="block3variables"} above `broadcast (buddy turn)`{:class="block3events"} and type `0`{:class="block3variables"}.
+Set `score`{:class="block3variables"} to `0`{:class="block3variables"} at the start of each game.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
@@ -25,9 +23,9 @@ broadcast (buddy turn v)
 
 ## Step 2
 
-Add `change [score] by ()`{:class="block3variables"} at the top of the `if`{:class="block3control"}.
+Give the player one point for each correct sequence.
 
-In the `else`{:class="block3control"}, add `say () for () seconds`{:class="block3looks"} with `join () ()`{:class="block3operators"} inside it. In the first box, type `Your score was`{:class="block3operators"} and a space. Put `score`{:class="block3variables"} in the second box.
+In the `else`{:class="block3control"} section, use `join`{:class="block3operators"} to show the final `score`{:class="block3variables"}. Leave a space after `Your score was`{:class="block3operators"}.
 
 ```blocks3
 when I receive [player turn v]
