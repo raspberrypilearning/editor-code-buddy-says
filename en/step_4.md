@@ -25,7 +25,7 @@ broadcast (buddy turn v)
 
 In `Variables`{:class="block3variables"}, choose **Make a Variable**. Name it `move`{:class="block3variables"} and choose **For all sprites**.
 
-Use the orange `move`{:class="block3variables"} variable to store a random position in `all_moves`{:class="block3variables"}. The pink `move`{:class="block3myblocks"} input takes a move name.
+Use the orange `move`{:class="block3variables"} variable to store a random position in `all_moves`{:class="block3variables"}.
 
 ```blocks3
 when I receive [buddy turn v]
@@ -54,3 +54,11 @@ set [move v] to (pick random (1) to (length of [all_moves v]))
 Click the green flag a few times. **Code Buddy** performs a random move each time.
 
 ![Code Buddy dances, blinks, then waves after saying "Watch me" each time.](images/step_4.gif){:width="450px"}
+
+> [!TIP]
+>
+> **Why are there two blocks called move?**
+>
+> The orange `move`{:class="block3variables"} variable works in any script on any sprite. It holds a position in the list, such as `2`{:class="block3variables"}.
+>
+> The pink `move`{:class="block3myblocks"} input only works inside `perform_move`{:class="block3myblocks"}. It holds the name of the move at that position, such as `jump`{:class="block3myblocks"}.
