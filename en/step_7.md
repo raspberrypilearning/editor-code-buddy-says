@@ -2,13 +2,14 @@
 
 ## Step 1
 
-When the **wave** button is clicked, set its size to `100%`{:class="block3looks"} and add `wave`{:class="block3variables"} to `player_moves`{:class="block3variables"}.
+The starter code already sets each button’s position and size when you click the green flag.
+
+Add a new script so clicking **wave** adds `wave`{:class="block3variables"} to `player_moves`{:class="block3variables"}.
 
 ![wave](images/wave-sprite.png){:width="100px"}
 
 ```blocks3
 when this sprite clicked
-set size to (100) %
 add [wave] to [player_moves v]
 ```
 
@@ -18,7 +19,6 @@ Make the button grow, play the `Pop`{:class="block3sound"} sound and shrink back
 
 ```blocks3
 when this sprite clicked
-set size to (100) %
 add [wave] to [player_moves v]
 +change size by (10)
 +play sound (Pop v) until done

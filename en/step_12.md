@@ -10,7 +10,7 @@ Set `score`{:class="block3variables"} to `0`{:class="block3variables"} at the st
 
 ```blocks3
 when I receive [start v]
-set [accepting moves v] to (0)
+set [moves allowed v] to (0)
 switch costume to (normal v)
 delete all of [player_moves v]
 delete all of [buddy_moves v]
@@ -32,11 +32,11 @@ In the `else`{:class="block3control"} section, use `join`{:class="block3operator
 ```blocks3
 when I receive [player turn v]
 delete all of [player_moves v]
-set [accepting moves v] to (1)
+set [moves allowed v] to (1)
 start sound (you try v)
 say [You try] for (1) seconds
 wait until <(length of [buddy_moves v]) = (length of [player_moves v])>
-set [accepting moves v] to (0)
+set [moves allowed v] to (0)
 if <(buddy_moves :: list) = (player_moves :: list)> then
 +change [score v] by (1)
 start sound (well done v)

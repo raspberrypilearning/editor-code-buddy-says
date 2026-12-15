@@ -2,15 +2,17 @@
 
 ## Step 1
 
-Make a variable called `accepting moves`{:class="block3variables"}. Choose **For all sprites**.
+Make a variable called `moves allowed`{:class="block3variables"}. Choose **For all sprites**.
 
-Set `accepting moves`{:class="block3variables"} to `0`{:class="block3variables"} at the start of the game.
+The buttons use `moves allowed`{:class="block3variables"} to check whose turn it is. This stops clicks from counting while **Code Buddy** shows the moves.
+
+Set `moves allowed`{:class="block3variables"} to `0`{:class="block3variables"} at the start of the game.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
 ```blocks3
 when I receive [start v]
-+set [accepting moves v] to (0)
++set [moves allowed v] to (0)
 switch costume to (normal v)
 delete all of [all_moves v]
 add [wave] to [all_moves v]
@@ -25,21 +27,20 @@ Set it to `1`{:class="block3variables"} when the player’s turn begins.
 ```blocks3
 when I receive [player turn v]
 delete all of [player_moves v]
-+set [accepting moves v] to (1)
++set [moves allowed v] to (1)
 start sound (you try v)
 say [You try] for (1) seconds
 ```
 
 ## Step 2
 
-Use `if <> then`{:class="block3control"} so the **wave** button only records a move and pops when `accepting moves`{:class="block3variables"} is `1`{:class="block3operators"}.
+Use `if <> then`{:class="block3control"} so the **wave** button only records a move and pops when `moves allowed`{:class="block3variables"} is `1`{:class="block3operators"}.
 
 ![wave](images/wave-sprite.png){:width="100px"}
 
 ```blocks3
 when this sprite clicked
-set size to (100) %
-+if <(accepting moves) = (1)> then
++if <(moves allowed) = (1)> then
 add [wave] to [player_moves v]
 change size by (10)
 play sound (Pop v) until done
@@ -53,8 +54,7 @@ Inside the first `if`{:class="block3control"}, add a second `if`{:class="block3c
 
 ```blocks3
 when this sprite clicked
-set size to (100) %
-if <(accepting moves) = (1)> then
+if <(moves allowed) = (1)> then
 +if <(length of [player_moves v]) < (length of [buddy_moves v])> then
 add [wave] to [player_moves v]
 change size by (10)

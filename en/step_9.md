@@ -14,8 +14,7 @@ In each copy, change `wave`{:class="block3variables"} in the `add`{:class="block
 
 ```blocks3
 when this sprite clicked
-set size to (100) %
-if <(accepting moves) = (1)> then
+if <(moves allowed) = (1)> then
 if <(length of [player_moves v]) < (length of [buddy_moves v])> then
 add [jump] to [player_moves v]
 change size by (10)
@@ -29,8 +28,7 @@ end
 
 ```blocks3
 when this sprite clicked
-set size to (100) %
-if <(accepting moves) = (1)> then
+if <(moves allowed) = (1)> then
 if <(length of [player_moves v]) < (length of [buddy_moves v])> then
 add [blink] to [player_moves v]
 change size by (10)
@@ -44,8 +42,7 @@ end
 
 ```blocks3
 when this sprite clicked
-set size to (100) %
-if <(accepting moves) = (1)> then
+if <(moves allowed) = (1)> then
 if <(length of [player_moves v]) < (length of [buddy_moves v])> then
 add [dance] to [player_moves v]
 change size by (10)
