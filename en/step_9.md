@@ -4,7 +4,11 @@
 
 ![wave](images/wave-sprite.png){:width="100px"}
 
-Drag the `when this sprite clicked`{:class="block3events"} script from **wave** onto **jump**, **blink** and **dance** in the Sprite pane.
+Drag the `when this sprite clicked`{:class="block3events"} script from **wave** onto **jump** in the Sprite pane. Let go when **jump** lights up.
+
+![The pointer drags the whole script by its top block and drops it onto the jump sprite.](images/copy-wave-script.gif){:width="450px"}
+
+Copy the same script from **wave** to **blink** and **dance**.
 
 ## Step 2
 
