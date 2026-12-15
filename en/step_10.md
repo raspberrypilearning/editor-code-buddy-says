@@ -2,9 +2,27 @@
 
 ## Step 1
 
-Wait until both lists are the same length. Then set `moves allowed`{:class="block3variables"} to `0`{:class="block3variables"}.
+Clear `player_moves`{:class="block3variables"} and `buddy_moves`{:class="block3variables"} when a new game starts.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
+
+```blocks3
+when I receive [start v]
+set [moves allowed v] to (0)
+switch costume to (normal v)
++delete all of [player_moves v]
++delete all of [buddy_moves v]
+delete all of [all_moves v]
+add [wave] to [all_moves v]
+add [jump] to [all_moves v]
+add [blink] to [all_moves v]
+add [dance] to [all_moves v]
+broadcast (buddy turn v)
+```
+
+## Step 2
+
+Wait until both lists are the same length. Then set `moves allowed`{:class="block3variables"} to `0`{:class="block3variables"}.
 
 ```blocks3
 when I receive [player turn v]
@@ -16,7 +34,7 @@ say [You try] for (1) seconds
 +set [moves allowed v] to (0)
 ```
 
-## Step 2
+## Step 3
 
 Did the player copy the moves in order? Use `if <> then else`{:class="block3control"} to compare the moves in both lists.
 
@@ -33,7 +51,7 @@ else
 end
 ```
 
-## Step 3
+## Step 4
 
 If the lists match, make **Code Buddy** say “Well done” and start the next turn.
 
@@ -55,7 +73,9 @@ end
 
 ## Now run your code
 
-Click the green flag. After “You try”, copy the moves in order. **Code Buddy** should say “Well done” and play a longer sequence.
+Click the green flag. **Code Buddy** should start with one move.
+
+After “You try”, copy the move. **Code Buddy** should say “Well done”, repeat the first move and add one more.
 
 If you make a mistake, the game stops for now.
 
