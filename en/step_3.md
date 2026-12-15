@@ -11,26 +11,26 @@ Duplicate the last `if`{:class="block3control"} block twice more and change the 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
 ```blocks3
-define perform_move (move :: custom-arg)
-if <(move :: custom-arg) = [wave]> then
+define perform_move (move :: custom)
+if <(move :: custom) = [wave]> then
 switch costume to (wave v)
 wait (0.5) seconds
 switch costume to (normal v)
 wait (0.5) seconds
 end
-+if <(move :: custom-arg) = [dance]> then
++if <(move :: custom) = [dance]> then
 switch costume to (dance v)
 wait (0.5) seconds
 switch costume to (normal v)
 wait (0.5) seconds
 end
-+if <(move :: custom-arg) = [jump]> then
++if <(move :: custom) = [jump]> then
 switch costume to (jump v)
 wait (0.5) seconds
 switch costume to (normal v)
 wait (0.5) seconds
 end
-+if <(move :: custom-arg) = [blink]> then
++if <(move :: custom) = [blink]> then
 switch costume to (blink v)
 wait (0.5) seconds
 switch costume to (normal v)

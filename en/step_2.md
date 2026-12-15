@@ -17,8 +17,8 @@ Inside the `if`{:class="block3control"}, add `switch costume to ()`{:class="bloc
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
 ```blocks3
-define perform_move (move :: custom-arg)
-if <(move :: custom-arg) = [wave]> then
+define perform_move (move :: custom)
+if <(move :: custom) = [wave]> then
 switch costume to (wave v)
 wait (0.5) seconds
 switch costume to (normal v)
