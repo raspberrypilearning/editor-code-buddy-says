@@ -9,11 +9,11 @@ In the `else`{:class="block3control"} section, make **Code Buddy** tell the play
 ```blocks3
 when I receive [player turn v]
 delete all of [player_moves v]
-set [accepting moves v] to (1)
+set [moves allowed v] to (1)
 start sound (you try v)
 say [You try] for (1) seconds
 wait until <(length of [buddy_moves v]) = (length of [player_moves v])>
-set [accepting moves v] to (0)
+set [moves allowed v] to (0)
 if <(buddy_moves :: list) = (player_moves :: list)> then
 start sound (well done v)
 say [Well done] for (1) seconds
@@ -31,7 +31,7 @@ Clear `player_moves`{:class="block3variables"} and `buddy_moves`{:class="block3v
 
 ```blocks3
 when I receive [start v]
-set [accepting moves v] to (0)
+set [moves allowed v] to (0)
 switch costume to (normal v)
 +delete all of [player_moves v]
 +delete all of [buddy_moves v]

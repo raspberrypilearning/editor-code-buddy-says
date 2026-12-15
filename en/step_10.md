@@ -2,18 +2,18 @@
 
 ## Step 1
 
-Wait until both lists are the same length. Then set `accepting moves`{:class="block3variables"} to `0`{:class="block3variables"}.
+Wait until both lists are the same length. Then set `moves allowed`{:class="block3variables"} to `0`{:class="block3variables"}.
 
 ![code buddy](images/code-buddy-sprite.png){:width="100px"}
 
 ```blocks3
 when I receive [player turn v]
 delete all of [player_moves v]
-set [accepting moves v] to (1)
+set [moves allowed v] to (1)
 start sound (you try v)
 say [You try] for (1) seconds
 +wait until <(length of [buddy_moves v]) = (length of [player_moves v])>
-+set [accepting moves v] to (0)
++set [moves allowed v] to (0)
 ```
 
 ## Step 2
@@ -23,11 +23,11 @@ Did the player copy the moves in order? Use `if <> then else`{:class="block3cont
 ```blocks3
 when I receive [player turn v]
 delete all of [player_moves v]
-set [accepting moves v] to (1)
+set [moves allowed v] to (1)
 start sound (you try v)
 say [You try] for (1) seconds
 wait until <(length of [buddy_moves v]) = (length of [player_moves v])>
-set [accepting moves v] to (0)
+set [moves allowed v] to (0)
 +if <(buddy_moves :: list) = (player_moves :: list)> then
 else
 end
@@ -40,11 +40,11 @@ If the lists match, make **Code Buddy** say “Well done” and start the next t
 ```blocks3
 when I receive [player turn v]
 delete all of [player_moves v]
-set [accepting moves v] to (1)
+set [moves allowed v] to (1)
 start sound (you try v)
 say [You try] for (1) seconds
 wait until <(length of [buddy_moves v]) = (length of [player_moves v])>
-set [accepting moves v] to (0)
+set [moves allowed v] to (0)
 if <(buddy_moves :: list) = (player_moves :: list)> then
 +start sound (well done v)
 +say [Well done] for (1) seconds
