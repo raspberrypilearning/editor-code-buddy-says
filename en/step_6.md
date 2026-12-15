@@ -13,10 +13,10 @@ start sound (watch me v)
 say [Watch me] for (1) seconds
 set [move v] to (pick random (1) to (length of [all_moves v]))
 add (item (move) of [all_moves v]) to [buddy_moves v]
-set [move v] to (1)
+set [position v] to (1)
 repeat (length of [buddy_moves v])
-perform_move (item (move) of [buddy_moves v]) :: custom
-change [move v] by (1)
+perform_move (item (position) of [buddy_moves v]) :: custom
+change [position v] by (1)
 end
 +broadcast (player turn v)
 ```
